@@ -1,0 +1,40 @@
+==================================================
+  Chat Log — Rule-Based Python Chatbot
+  Session: 2026-06-23 23:25:00
+==================================================
+
+Bot: Hello! I'm your chatbot. Type anything to start chatting!
+
+User: hello
+Bot: Hi! Nice to meet you.
+
+User: how are you
+Bot: I am fine, thanks for asking.
+
+User: What is AI?
+Bot: Sorry, I don't understand that yet. Type 'help' for a list of commands.
+
+User: what is your name
+Bot: I am a Python Chatbot.
+
+User: who created you
+Bot: I was created as a Python internship project.
+
+User: what can you do
+Bot: I can answer basic questions and chat with you.
+
+User: help
+Bot: You can ask me things like 'hello', 'how are you', 'what is your name', 'who created you', or 'what can you do'. Type 'bye' or 'exit' to quit.
+
+User: HELLO
+Bot: Hi! Nice to meet you.
+
+User: thank you
+Bot: You're welcome!
+
+User: bye
+Bot: Goodbye! Have a great day.
+
+--------------------------------------------------
+Total user messages: 10
+--------------------------------------------------
